@@ -23,7 +23,7 @@ public class TokenValidator {
             var validationResult = action.validate(token);
 
             if (validationResult.hasErrors()) {
-                result.addErrors(ERROR_FORMAT.formatted(action.getPermission().name(), validationResult.getError()));
+                result.addError(ERROR_FORMAT.formatted(action.getPermission().name(), validationResult.getError()));
             } else {
                 result.addPermission(validationResult.getGrantedPermission());
                 successCount++;

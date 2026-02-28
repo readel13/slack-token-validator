@@ -24,7 +24,7 @@ public class TokenValidatorResult {
         permissions.add(permission);
     }
 
-    public void addErrors(String error) {
+    public void addError(String error) {
         if (StringUtils.isBlank(error)) {
             return;
         }
