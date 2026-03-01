@@ -3,7 +3,7 @@ package org.example.validation.validator;
 import lombok.Builder;
 import lombok.Data;
 import org.apache.commons.lang3.StringUtils;
-import org.example.validation.result.GrantedPermission;
+import org.example.validation.permission.GrantedPermission;
 
 import java.util.ArrayList;
 import java.util.List;

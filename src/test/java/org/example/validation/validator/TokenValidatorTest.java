@@ -5,7 +5,7 @@ import org.example.token.provider.TokenProvider;
 import org.example.validation.actions.DummySlackArchiveChannelActionValidator;
 import org.example.validation.actions.ValidatableAction;
 import org.example.validation.actions.factory.ValidationActionFactory;
-import org.example.validation.result.GrantedPermission;
+import org.example.validation.permission.GrantedPermission;
 import org.junit.jupiter.api.Test;
 
 import java.util.Arrays;

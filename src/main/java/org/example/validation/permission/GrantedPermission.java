@@ -1,4 +1,4 @@
-package org.example.validation.result;
+package org.example.validation.permission;
 
 public enum GrantedPermission {
 

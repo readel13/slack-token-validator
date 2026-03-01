@@ -1,7 +1,6 @@
 package org.example.validation.actions;
 
-import org.example.validation.result.GrantedPermission;
-import org.example.validation.result.ValidationActionResult;
+import org.example.validation.permission.GrantedPermission;
 
 public interface ValidatableAction {
 
